@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>FaithandFoundJapan — Jaime &amp; Vie</title>
+<meta name="description" content="FaithandFoundJapan by Jaime &amp; Vie: a faith-filled Etsy shop and His Plan, a Christian dating site in English and Spanish.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Jost:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf6f1; --bg2:#f4e8df; --surface:#fffdfa; --ink:#43302c; --ink2:#7c655e;
+  --rose:#b76e79; --rose-deep:#96525f; --gold:#a98548; --line:#e3cfc2;
+  --band:#43302c; --band-ink:#f7ece2; --band-soft:#d9c2b2;
+  --shadow:0 18px 44px rgba(90,55,45,.14);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#211816; --bg2:#2a1e1b; --surface:#2e211e; --ink:#f3e7dc; --ink2:#c4a99b;
+    --rose:#d99aa4; --rose-deep:#e5b3bb; --gold:#d3af74; --line:#4a3630;
+    --band:#17100e; --band-soft:#c9ab99;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Jost",system-ui,sans-serif; font-size:17px; line-height:1.6;
+  padding-bottom:env(safe-area-inset-bottom);
+}
+h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,serif; line-height:1.12; margin:0}
+a{color:inherit}
+.wrap{max-width:1120px; margin:0 auto; padding:0 22px}
+.wordmark{font-family:"Cormorant Garamond",Georgia,serif; font-size:1.45rem; font-weight:600; text-decoration:none; white-space:nowrap}
+.wordmark .and{color:var(--rose); font-style:italic}
+nav{
+  position:sticky; top:0; z-index:10;
+  background:color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-in{display:flex; align-items:center; gap:28px; min-height:68px}
+.nav-links{display:flex; gap:26px; margin-left:auto}
+.nav-links a{text-decoration:none; font-weight:500}
+.nav-links a:hover{color:var(--rose-deep)}
+.toggle{display:flex; margin-left:auto; border:1px solid var(--line); border-radius:999px; overflow:hidden; background:var(--surface)}
+.nav-links + .toggle{margin-left:0}
+.toggle button{
+  border:0; background:transparent; color:var(--ink2); cursor:pointer;
+  font:inherit; font-weight:600; padding:8px 16px; min-height:40px;
+}
+.toggle button[aria-pressed="true"]{background:var(--rose); color:#fff}
+.eyebrow{color:var(--gold); text-transform:uppercase; letter-spacing:.16em; font-size:.82rem; font-weight:600}
+.hero{display:grid; grid-template-columns:1.05fr .95fr; gap:56px; align-items:center; padding:72px 0 84px}
+.hero h1{font-size:clamp(3.2rem,8vw,5.6rem); font-weight:600; margin:14px 0 18px}
+.hero h1 .and{color:var(--rose); font-style:italic}
+.tagline{color:var(--ink2); font-size:1.14rem; max-width:34rem}
+.btns{display:flex; flex-wrap:wrap; gap:14px; margin-top:30px}
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; min-height:52px;
+  padding:12px 26px; border-radius:999px; text-decoration:none; font-weight:600;
+  border:1px solid transparent;
+}
+.btn-solid{background:var(--rose); color:#fff}
+.btn-solid:hover{background:var(--rose-deep)}
+.btn-ghost{border-color:var(--gold); color:var(--ink); background:transparent}
+.btn-ghost:hover{border-color:var(--rose); color:var(--rose-deep)}
+.hero figure{margin:0; text-align:center}
+.hero img{
+  width:100%; aspect-ratio:4/4.4; object-fit:cover; object-position:58% 30%;
+  border-radius:999px 999px 22px 22px; box-shadow:var(--shadow); display:block;
+}
+.hero figcaption{color:var(--ink2); margin-top:16px; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-size:1.15rem}
+.verse{background:var(--band); color:var(--band-ink); text-align:center; padding:64px 22px}
+.verse p{font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-size:clamp(1.7rem,4vw,2.5rem); margin:0 auto 14px; max-width:44rem; line-height:1.3}
+.verse .ref{text-transform:uppercase; letter-spacing:.18em; font-size:.8rem; color:var(--band-soft)}
+section{padding:84px 0}
+.rule{width:56px; height:2px; background:var(--gold); margin-bottom:22px}
+h2{font-size:clamp(2.2rem,5vw,3.2rem); font-weight:600; margin-bottom:16px}
+.intro{color:var(--ink2); max-width:42rem; margin:0 0 44px}
+.cards{display:grid; grid-template-columns:1fr 1fr; gap:28px}
+.card{background:var(--surface); border:1px solid var(--line); border-radius:22px; padding:38px; box-shadow:var(--shadow)}
+.card .no{color:var(--gold); font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-size:1.2rem}
+.card h3{font-size:2rem; margin:8px 0 4px}
+.card .sub{color:var(--rose-deep); font-weight:600; margin-bottom:16px}
+.card p{color:var(--ink2)}
+.card ul{list-style:none; margin:24px 0 30px; padding:0}
+.card li{padding:11px 0; border-top:1px solid var(--line)}
+.card li::before{content:"✦"; color:var(--gold); margin-right:12px}
+.shop-sec{background:var(--bg2)}
+.covers{display:grid; grid-template-columns:repeat(4,1fr); gap:24px}
+.cover{text-decoration:none; background:var(--surface); border:1px solid var(--line); border-radius:18px; overflow:hidden; box-shadow:var(--shadow)}
+.cover img{width:100%; aspect-ratio:3/3.4; object-fit:cover; object-position:top; display:block}
+.cover .ct{padding:18px 20px 22px}
+.cover h3{font-size:1.35rem; margin-bottom:6px}
+.cover p{color:var(--ink2); margin:0; font-size:.96rem}
+.shop-note{display:flex; flex-wrap:wrap; align-items:center; gap:20px; margin-top:40px}
+.shop-note p{color:var(--ink2); margin:0; flex:1; min-width:240px}
+.story{display:grid; grid-template-columns:1.1fr .9fr; gap:64px}
+.story p{color:var(--ink2)}
+.story .closing{color:var(--ink); font-weight:600}
+.values{margin:0; padding:0; list-style:none}
+.values li{padding:22px 0; border-top:1px solid var(--line)}
+.values li:first-child{border-top:0; padding-top:6px}
+.values .num{color:var(--gold); font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-size:1.25rem; margin-right:12px}
+.values h3{display:inline; font-size:1.5rem}
+.values p{color:var(--ink2); margin:8px 0 0}
+.banner{background:var(--band); color:var(--band-ink); border-radius:28px; text-align:center; padding:72px 32px}
+.banner h2 .rose{color:var(--rose); font-style:italic}
+.banner p{color:var(--band-soft); max-width:40rem; margin:0 auto}
+.banner .btns{justify-content:center}
+.banner .btn-ghost{color:var(--band-ink)}
+footer{border-top:1px solid var(--line); padding:52px 0 64px; text-align:center}
+footer .line{color:var(--ink2); margin:10px 0 24px}
+.foot-links{display:flex; flex-wrap:wrap; gap:28px; justify-content:center}
+.foot-links a{text-decoration:none; font-weight:500}
+.foot-links a:hover{color:var(--rose-deep)}
+@media (max-width:900px){.covers{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr; padding:52px 0 64px}
+  .story{grid-template-columns:1fr; gap:40px}
+}
+@media (max-width:760px){.cards{grid-template-columns:1fr}}
+@media (max-width:640px){
+  .nav-links{display:none}
+  section{padding:60px 0}
+  .card{padding:30px 24px}
+}
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="wordmark" href="#top">Faith<em class="and">and</em>FoundJapan</a>
+    <div class="nav-links">
+      <a href="#shop" data-en="The Shop" data-es="La tienda">The Shop</a>
+      <a href="https://faithandfound.org" target="_blank" rel="noopener">His Plan</a>
+      <a href="#story" data-en="Our Story" data-es="Nuestra historia">Our Story</a>
+    </div>
+    <div class="toggle" role="group" aria-label="Language / Idioma">
+      <button type="button" id="btn-en" aria-pressed="true">EN</button>
+      <button type="button" id="btn-es" aria-pressed="false">ES</button>
+    </div>
+  </div>
+</nav>
+
+<header class="wrap hero">
+  <div>
+    <div class="eyebrow" data-en="Jaime &amp; Vie · Japan" data-es="Jaime y Vie · Japón">Jaime &amp; Vie · Japan</div>
+    <h1>Faith<em class="and">and</em>Found<br>Japan</h1>
+    <p class="tagline" data-en="One small company, built on prayer: a shop of beautiful faith-filled printables, and His Plan — a place for Christians to find each other, in His timing." data-es="Una pequeña empresa, construida en oración: una tienda de imprimibles hermosos llenos de fe, y His Plan, un lugar para que los cristianos se encuentren, en Su tiempo.">One small company, built on prayer: a shop of beautiful faith-filled printables, and His Plan — a place for Christians to find each other, in His timing.</p>
+    <div class="btns">
+      <a class="btn btn-solid" href="https://etsy.com/shop/FaithandFoundJapan" target="_blank" rel="noopener" data-en="Visit our Etsy shop →" data-es="Visita nuestra tienda en Etsy →">Visit our Etsy shop →</a>
+      <a class="btn btn-ghost" href="https://faithandfound.org" target="_blank" rel="noopener" data-en="Visit His Plan →" data-es="Visita His Plan →">Visit His Plan →</a>
+    </div>
+  </div>
+  <figure>
+    <img src="assets/jaime-and-vie.webp" alt="Anime-style portrait of Jaime and Vie, the founders of FaithandFoundJapan">
+    <figcaption data-en="Jaime &amp; Vie — husband and wife, founders" data-es="Jaime y Vie — esposos y fundadores">Jaime &amp; Vie — husband and wife, founders</figcaption>
+  </figure>
+</header>
+
+<div class="verse">
+  <p data-en="“A cord of three strands is not quickly broken.”" data-es="«Cordón de tres dobleces no se rompe pronto.»">“A cord of three strands is not quickly broken.”</p>
+  <div class="ref" data-en="Ecclesiastes 4:12" data-es="Eclesiastés 4:12">Ecclesiastes 4:12</div>
+</div>
+
+<section class="wrap">
+  <div class="rule"></div>
+  <h2 data-en="Two houses, one foundation" data-es="Dos casas, un fundamento">Two houses, one foundation</h2>
+  <p class="intro" data-en="Everything we make starts the same way our marriage did: with prayer, and with identity in Christ first." data-es="Todo lo que hacemos comienza igual que nuestro matrimonio: con oración, y con la identidad en Cristo primero.">Everything we make starts the same way our marriage did: with prayer, and with identity in Christ first.</p>
+  <div class="cards">
+    <article class="card" id="shop">
+      <div class="no">No. 01</div>
+      <h3>FaithandFoundJapan</h3>
+      <div class="sub" data-en="Our Etsy shop · Open now" data-es="Nuestra tienda en Etsy · Abierta">Our Etsy shop · Open now</div>
+      <p data-en="Classy, printable resources for faith, family and everyday life — designed by Jaime &amp; Vie in Japan, in English and Spanish, ready to download and use today." data-es="Recursos imprimibles y elegantes para la fe, la familia y la vida diaria, diseñados por Jaime y Vie en Japón, en inglés y español, listos para descargar y usar hoy.">Classy, printable resources for faith, family and everyday life — designed by Jaime &amp; Vie in Japan, in English and Spanish, ready to download and use today.</p>
+      <ul>
+        <li data-en="Bible reading plans &amp; prayer journals" data-es="Planes de lectura bíblica y diarios de oración">Bible reading plans &amp; prayer journals</li>
+        <li data-en="Money Reset &amp; cash-stuffing planners" data-es="Planificadores Money Reset y de sobres de efectivo">Money Reset &amp; cash-stuffing planners</li>
+        <li data-en="Colouring pages &amp; resources for kids" data-es="Páginas para colorear y recursos para niños">Colouring pages &amp; resources for kids</li>
+        <li data-en="Spanish Bible resources for the whole family" data-es="Recursos bíblicos en español para toda la familia">Spanish Bible resources for the whole family</li>
+      </ul>
+      <a class="btn btn-solid" href="https://etsy.com/shop/FaithandFoundJapan" target="_blank" rel="noopener" data-en="Shop on Etsy →" data-es="Comprar en Etsy →">Shop on Etsy →</a>
+    </article>
+    <article class="card">
+      <div class="no">No. 02</div>
+      <h3>His Plan — Faith &amp; Found</h3>
+      <div class="sub" data-en="Christian dating · English &amp; Español" data-es="Citas cristianas · Inglés y español">Christian dating · English &amp; Español</div>
+      <p data-en="A dating home for Christians who believe identity in Christ is non-negotiable — built from our own story of prayer, patience, and God bringing two people together." data-es="Un hogar de citas para cristianos que creen que la identidad en Cristo no es negociable, construido desde nuestra propia historia de oración, paciencia y de cómo Dios unió a dos personas.">A dating home for Christians who believe identity in Christ is non-negotiable — built from our own story of prayer, patience, and God bringing two people together.</p>
+      <ul>
+        <li data-en="Faith first, always" data-es="La fe primero, siempre">Faith first, always</li>
+        <li data-en="In English &amp; Español" data-es="En inglés y español">In English &amp; Español</li>
+        <li data-en="For people praying for a spouse" data-es="Para quienes oran por un esposo o una esposa">For people praying for a spouse</li>
+        <li data-en="In His timing, not the world's" data-es="En Su tiempo, no en el del mundo">In His timing, not the world's</li>
+      </ul>
+      <a class="btn btn-solid" href="https://faithandfound.org" target="_blank" rel="noopener" data-en="Visit His Plan →" data-es="Visita His Plan →">Visit His Plan →</a>
+    </article>
+  </div>
+</section>
+
+<section class="shop-sec">
+  <div class="wrap">
+    <div class="rule"></div>
+    <h2 data-en="From the shop" data-es="Desde la tienda">From the shop</h2>
+    <p class="intro" data-en="A few of our favourites. Every cover is made to be beautiful — because classy matters." data-es="Algunos de nuestros favoritos. Cada portada está hecha para ser hermosa, porque la elegancia importa.">A few of our favourites. Every cover is made to be beautiful — because classy matters.</p>
+    <div class="covers">
+      <a class="cover" href="https://etsy.com/shop/FaithandFoundJapan" target="_blank" rel="noopener">
+        <img src="assets/bible-in-a-year.png" alt="Cover of Bible in a Year 2027 Reading Plan" loading="lazy">
+        <div class="ct">
+          <h3>Bible in a Year</h3>
+          <p data-en="The whole Bible in 365 days — about 3 chapters a day." data-es="Toda la Biblia en 365 días, unos 3 capítulos al día.">The whole Bible in 365 days — about 3 chapters a day.</p>
+        </div>
+      </a>
+      <a class="cover" href="https://etsy.com/shop/FaithandFoundJapan" target="_blank" rel="noopener">
+        <img src="assets/prayer-for-couples.png" alt="Cover of 30 Days of Prayer for Couples" loading="lazy">
+        <div class="ct">
+          <h3 data-en="30 Days of Prayer for Couples" data-es="30 días de oración para parejas">30 Days of Prayer for Couples</h3>
+          <p data-en="Ten minutes a day. Thirty days. One stronger cord." data-es="Diez minutos al día. Treinta días. Un cordón más fuerte.">Ten minutes a day. Thirty days. One stronger cord.</p>
+        </div>
+      </a>
+      <a class="cover" href="https://etsy.com/shop/FaithandFoundJapan" target="_blank" rel="noopener">
+        <img src="assets/money-reset.png" alt="No-Spend January 2027 tracker from the Money Reset planner" loading="lazy">
+        <div class="ct">
+          <h3>Money Reset</h3>
+          <p data-en="A gentle reset for your money — no-spend trackers and simple plans." data-es="Un reinicio suave para tu dinero: retos sin gastar y planes simples.">A gentle reset for your money — no-spend trackers and simple plans.</p>
+        </div>
+      </a>
+      <a class="cover" href="https://etsy.com/shop/FaithandFoundJapan" target="_blank" rel="noopener">
+        <img src="assets/coloring-pages.png" alt="Cover of Cute Animals Coloring Pages for kids" loading="lazy">
+        <div class="ct">
+          <h3 data-en="Colouring Pages for Kids" data-es="Páginas para colorear para niños">Colouring Pages for Kids</h3>
+          <p data-en="Cute animals and seasonal pages — print &amp; colour." data-es="Animales tiernos y páginas de temporada: imprime y colorea.">Cute animals and seasonal pages — print &amp; colour.</p>
+        </div>
+      </a>
+    </div>
+    <div class="shop-note">
+      <p data-en="New listings arrive often, in English and Spanish. Come and see what's new." data-es="Llegan novedades seguido, en inglés y español. Ven a ver lo nuevo.">New listings arrive often, in English and Spanish. Come and see what's new.</p>
+      <a class="btn btn-ghost" href="https://etsy.com/shop/FaithandFoundJapan" target="_blank" rel="noopener">etsy.com/shop/FaithandFoundJapan →</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="story">
+  <div class="story">
+    <div>
+      <div class="rule"></div>
+      <h2 data-en="Our story" data-es="Nuestra historia">Our story</h2>
+      <p data-en="We are Jaime &amp; Vie — husband and wife, building our life together in Japan. Before we ever met, we were both praying. Family and friends were praying too. And God answered." data-es="Somos Jaime y Vie, esposos, construyendo nuestra vida juntos en Japón. Antes de conocernos, ambos estábamos orando. La familia y los amigos también oraban. Y Dios respondió.">We are Jaime &amp; Vie — husband and wife, building our life together in Japan. Before we ever met, we were both praying. Family and friends were praying too. And God answered.</p>
+      <p data-en="For us, identity in Christ was non-negotiable. That one foundation changed everything — and it is the foundation of everything we now make together, from a printable planner to a dating site for people still praying the prayer we once prayed." data-es="Para nosotros, la identidad en Cristo no era negociable. Ese fundamento lo cambió todo, y es el fundamento de todo lo que ahora hacemos juntos, desde un planificador imprimible hasta un sitio de citas para quienes aún oran la oración que nosotros oramos.">For us, identity in Christ was non-negotiable. That one foundation changed everything — and it is the foundation of everything we now make together, from a printable planner to a dating site for people still praying the prayer we once prayed.</p>
+      <p class="closing" data-en="FaithandFoundJapan is our family company. Welcome in." data-es="FaithandFoundJapan es nuestra empresa familiar. Bienvenidos.">FaithandFoundJapan is our family company. Welcome in.</p>
+    </div>
+    <ul class="values">
+      <li>
+        <span class="num">I.</span><h3 data-en="Faith first" data-es="La fe primero">Faith first</h3>
+        <p data-en="Prayer before product. If it doesn't honour God, we don't make it." data-es="La oración antes que el producto. Si no honra a Dios, no lo hacemos.">Prayer before product. If it doesn't honour God, we don't make it.</p>
+      </li>
+      <li>
+        <span class="num">II.</span><h3 data-en="Made beautifully" data-es="Hecho con belleza">Made beautifully</h3>
+        <p data-en="Classy covers, calm pages, careful details — beautiful things help people keep going." data-es="Portadas elegantes, páginas tranquilas, detalles cuidados: las cosas hermosas ayudan a seguir adelante.">Classy covers, calm pages, careful details — beautiful things help people keep going.</p>
+      </li>
+      <li>
+        <span class="num">III.</span><h3 data-en="For real life" data-es="Para la vida real">For real life</h3>
+        <p data-en="For couples, families and tight budgets — in English and Spanish, from our home in Japan to yours." data-es="Para parejas, familias y presupuestos ajustados, en inglés y español, desde nuestro hogar en Japón hasta el tuyo.">For couples, families and tight budgets — in English and Spanish, from our home in Japan to yours.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap" id="his-plan" style="padding-top:0">
+  <div class="banner">
+    <div class="eyebrow" data-en="Christian dating · English &amp; Español" data-es="Citas cristianas · Inglés y español">Christian dating · English &amp; Español</div>
+    <h2 style="margin-top:14px">His Plan — <span class="rose">Faith &amp; Found</span></h2>
+    <p data-en="Still praying for your person? So were we. His Plan is our Christian dating home, where identity in Christ comes first. Visit us at faithandfound.org, in English and Spanish." data-es="¿Sigues orando por tu persona? Nosotros también lo hacíamos. His Plan es nuestro hogar de citas cristianas, donde la identidad en Cristo es lo primero. Visítanos en faithandfound.org, en inglés y español.">Still praying for your person? So were we. His Plan is our Christian dating home, where identity in Christ comes first. Visit us at faithandfound.org, in English and Spanish.</p>
+    <div class="btns">
+      <a class="btn btn-solid" href="https://faithandfound.org" target="_blank" rel="noopener" data-en="Visit faithandfound.org →" data-es="Visita faithandfound.org →">Visit faithandfound.org →</a>
+      <a class="btn btn-ghost" href="https://etsy.com/shop/FaithandFoundJapan" target="_blank" rel="noopener" data-en="Visit the shop" data-es="Visita la tienda">Visit the shop</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="wordmark">Faith<em class="and">and</em>FoundJapan</span>
+    <div class="line" data-en="Jaime &amp; Vie · Made with prayer in Japan" data-es="Jaime y Vie · Hecho con oración en Japón">Jaime &amp; Vie · Made with prayer in Japan</div>
+    <div class="foot-links">
+      <a href="https://etsy.com/shop/FaithandFoundJapan" target="_blank" rel="noopener">Etsy</a>
+      <a href="https://faithandfound.org" target="_blank" rel="noopener">His Plan</a>
+      <a href="#story" data-en="Our Story" data-es="Nuestra historia">Our Story</a>
+      <a href="https://www.instagram.com/vieinjapan" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btnEn=document.getElementById('btn-en');
+  var btnEs=document.getElementById('btn-es');
+  function setLang(lang){
+    document.documentElement.lang=lang;
+    document.querySelectorAll('[data-en]').forEach(function(el){
+      el.innerHTML=el.getAttribute(lang==='es'?'data-es':'data-en');
+    });
+    btnEn.setAttribute('aria-pressed', lang==='en'?'true':'false');
+    btnEs.setAttribute('aria-pressed', lang==='es'?'true':'false');
+  }
+  btnEn.addEventListener('click',function(){setLang('en');});
+  btnEs.addEventListener('click',function(){setLang('es');});
+})();
+</script>
+</body>
+</html>
